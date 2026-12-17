@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.5.1](https://github.com/werf/nelm/compare/v2.5.0...v2.5.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* bound OCI tag listing and update oras-go to v2.7.1 ([#868](https://github.com/werf/nelm/issues/868)) ([4784510](https://github.com/werf/nelm/commit/478451070518dc34da8d0b6f75f8663bed06aa2e))
+* dependency condition ignores export-values from values.yaml of the charts ([#856](https://github.com/werf/nelm/issues/856)) ([b1b1476](https://github.com/werf/nelm/commit/b1b14768933254341ee14dfdd467b8624ee0a98f))
+* keep release locks exclusive and do not hang after losing a lease ([#871](https://github.com/werf/nelm/issues/871)) ([6a75035](https://github.com/werf/nelm/commit/6a750357c83c8f0c5a90e8a38163976d8f7fe5f5))
+* secret-values.yaml of a nested subchart doesn't override its values.yaml ([#855](https://github.com/werf/nelm/issues/855)) ([2bd194f](https://github.com/werf/nelm/commit/2bd194f28fcb4222eb69abed85129e3f682ddc6b))
+
 ## [2.5.0](https://github.com/werf/nelm/compare/v2.4.0...v2.5.0) (2026-12-13)
 
 
